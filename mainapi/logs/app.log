@@ -1,0 +1,8 @@
+{"levelname": "INFO", "asctime": "2025-11-16T06:54:12+0500", "name": "nl2sql", "module": "main", "message": "Launching application (production=False) on 127.0.0.1:8000 with workers=1 reload=True"}
+{"levelname": "INFO", "asctime": "2025-11-16T06:59:11+0500", "name": "nl2sql", "module": "main", "message": "Launching application (production=False) on 127.0.0.1:8000 with workers=1 reload=True"}
+{"levelname": "INFO", "asctime": "2025-11-16T07:00:58+0500", "name": "nl2sql", "module": "main", "message": "Launching application (production=False) on 127.0.0.1:8787 with workers=1 reload=True"}
+{"levelname": "INFO", "asctime": "2025-11-16T07:05:40+0500", "name": "nl2sql", "module": "main", "message": "Launching application (production=False) on 127.0.0.1:8787 with workers=1 reload=True"}
+{"levelname": "INFO", "asctime": "2025-11-16T07:24:11+0500", "name": "nl2sql", "module": "main", "message": "Launching application (production=False) on 127.0.0.1:8787 with workers=1 reload=True"}
+{"levelname": "INFO", "asctime": "2025-11-16T07:33:24+0500", "name": "nl2sql", "module": "main", "message": "Launching application (production=False) on 127.0.0.1:8787 with workers=1 reload=True"}
+{"levelname": "INFO", "asctime": "2025-11-16T07:39:09+0500", "name": "nl2sql", "module": "main", "message": "Launching application (production=False) on 127.0.0.1:8787 with workers=1 reload=True"}
+{"levelname": "INFO", "asctime": "2025-11-16T07:43:52+0500", "name": "nl2sql", "module": "main", "message": "Launching application (production=False) on 127.0.0.1:8787 with workers=1 reload=True"}

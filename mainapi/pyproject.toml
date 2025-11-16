@@ -1,0 +1,29 @@
+[project]
+name = "mainapi"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Labubu team",email = "you@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "fastapi (>=0.121.2,<0.122.0)",
+    "uvicorn (>=0.38.0,<0.39.0)",
+    "pydantic (>=2.12.4,<3.0.0)",
+    "python-jose (>=3.5.0,<4.0.0)",
+    "passlib[bcrypt] (>=1.7.4,<2.0.0)",
+    "jsonformatter (>=0.3.4,<0.4.0)",
+    "vllm (>=0.5.1,<1.0.0)",
+    "sqlparse (>=0.4.4,<1.0.0)",
+    "pydantic-settings (>=2.12.0,<3.0.0)",
+    "bcrypt (==4.3.0)",
+    "sqlalchemy[asyncio] (>=2.0.44,<3.0.0)",
+    "asyncpg (>=0.30.0,<0.31.0)",
+    "psycopg2-binary (>=2.9.11,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
